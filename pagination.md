@@ -20,3 +20,8 @@ var pagination = new Pagination({
 });
 $(_this.el).find('#pagination').html(pagination.el);
 ```
+===模板代码
+```
+<div id="pagination">
+</div>
+```
